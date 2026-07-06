@@ -88,5 +88,18 @@ Melhorias que pretendo implementar nas próximas versões ou aplicar nos próxim
 - Permitir configurar a quantidade de workers pela linha de comando.
 - Melhorar o tratamento de logs e erros.
 
+## 🎓 O que aprendi
+
+Durante este projeto pratiquei:
+
+- Goroutines
+- Channels
+- Worker Pools
+- WaitGroups
+- Consumo de APIs HTTP
+- Geração de hashes SHA-1
+- Leitura de arquivos
+- Tratamento de erros em Go
+
 ---
 *Desenvolvido para estudo e livre para uso. *

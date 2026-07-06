@@ -1,0 +1,11 @@
+# Binários gerados pelo Go
+*.exe
+pswrd_checker_linux
+pswrd_checker_mac
+
+# Arquivos de teste e logs
+test_passwords.txt
+
+
+# Pastas de dependências
+vendor/
